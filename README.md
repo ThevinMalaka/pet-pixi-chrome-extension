@@ -1,17 +1,17 @@
 <p align="center">
-  <a href="https://chromewebstore.google.com/detail/fgafahmolfgajejjdmeoimapeojnfipf?utm_source=github&utm_medium=readme"><img src="assets/banner.svg" alt="Pet Pixi Chrome extension — tiny pixel pets that live in your browser tabs, even your own pet" width="100%"></a>
+  <a href="https://chromewebstore.google.com/detail/fgafahmolfgajejjdmeoimapeojnfipf?utm_source=github&utm_medium=readme"><img src="assets/banner.svg" alt="Pet Pixi Chrome extension - tiny pixel pets that live in your browser tabs, even your own pet" width="100%"></a>
 </p>
 
-<h1 align="center">Pet Pixi — Pixel Pets for Your Chrome Tabs</h1>
+<h1 align="center">Pet Pixi - Pixel Pets for Your Chrome Tabs</h1>
 
 <p align="center">
-  <b>Tiny pixel pets that live in your tabs — even your own pet.</b><br>
+  <b>Tiny pixel pets that live in your tabs - even your own pet.</b><br>
   Adopt one of 27 cute pixel pets, or turn a photo of your real dog, cat or bunny into a pixel pet that walks along the bottom of every website.<br>
-  Feed it, pet it, play ball, watch it nap in a nightcap — and grow your bond a little every day.
+  Feed it, pet it, play ball, watch it nap in a nightcap - and grow your bond a little every day.
 </p>
 
 <p align="center">
-  <a href="https://chromewebstore.google.com/detail/fgafahmolfgajejjdmeoimapeojnfipf?utm_source=github&utm_medium=readme"><img alt="Add to Chrome — it's free" src="https://img.shields.io/badge/Add%20to%20Chrome-it's%20free-ff5d8f?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=4285F4" height="44"></a><br>
+  <a href="https://chromewebstore.google.com/detail/fgafahmolfgajejjdmeoimapeojnfipf?utm_source=github&utm_medium=readme"><img alt="Add to Chrome - it's free" src="https://img.shields.io/badge/Add%20to%20Chrome-it's%20free-ff5d8f?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=4285F4" height="44"></a><br>
   <sub>⭐ Available now on the <a href="https://chromewebstore.google.com/detail/fgafahmolfgajejjdmeoimapeojnfipf?utm_source=github&utm_medium=readme"><b>Chrome Web Store</b></a> · works in Chrome, Edge, Brave and Opera</sub>
 </p>
 
@@ -27,13 +27,13 @@
 <p align="center">
   <a href="https://chromewebstore.google.com/detail/fgafahmolfgajejjdmeoimapeojnfipf?utm_source=github&utm_medium=readme"><b>🧩 Add to Chrome</b></a> ·
   <a href="https://github.com/ThevinMalaka/pet-pixi-chrome-extension"><b>🌐 GitHub</b></a> ·
-  <a href="#-whats-new-in-106">What's new</a> ·
+  <a href="#-whats-new-in-107">What's new</a> ·
   <a href="#-how-to-videos">Videos</a> ·
   <a href="#-install">Install</a> ·
   <a href="#-features">Features</a> ·
   <a href="#-wardrobe">Wardrobe</a> ·
   <a href="#-bond-levels--daily-care">Bond levels</a> ·
-  <a href="#-pet-pixi-pro--photo-pet-wardrobe--ultra-hd"><b>⭐ Pro</b></a> ·
+  <a href="#-pet-pixi-pro---photo-pet-wardrobe--ultra-hd"><b>⭐ Pro</b></a> ·
   <a href="#-privacy">Privacy</a> ·
   <a href="#-faq">FAQ</a>
 </p>
@@ -42,32 +42,44 @@
 
 ## 🐶 What is Pet Pixi?
 
-Pet Pixi is a free **virtual pet Chrome extension**. It puts a tiny **pixel pet** at the bottom of every browser tab — a little desktop companion that walks, naps, chases balls and waits for snacks while you work, study or browse.
+Pet Pixi is a free **virtual pet Chrome extension**. It puts a tiny **pixel pet** at the bottom of every browser tab - a little desktop companion that walks, naps, chases balls and waits for snacks while you work, study or browse.
 
-- **Pick a pixel pet** — 27 hand-drawn friends: cat, dog, bunny, fox, panda, frog, dino, turtle, snail and more.
-- **Or bring your own pet** — upload a photo of your real dog, cat, bunny or bird and Pet Pixi turns it into a **pixel art pet** (or a cute cut-out sticker) that lives in your tabs. Your photo is processed on your computer and never uploaded. *(Photo Pet is part of [Pet Pixi Pro](#-pet-pixi-pro--photo-pet-wardrobe--ultra-hd), a one-time purchase.)*
-- **See them in soft 3D** — with **Ultra HD** every pet becomes a little glossy 3D toy, outfits included. *(Pro)*
-- **Cozy, never needy** — pets never die, run away or get sick. No account, no sign-in, no ads.
-- **Works everywhere you browse** — Google Chrome, Microsoft Edge, Brave and Opera.
+- **Pick a pixel pet** - 27 hand-drawn friends: cat, dog, bunny, fox, panda, frog, dino, turtle, snail and more.
+- **Or bring your own pet** - upload a photo of your real dog, cat, bunny or bird and Pet Pixi turns it into a **pixel art pet** (or a cute cut-out sticker) that lives in your tabs. Your photo is processed on your computer and never uploaded. *(Photo Pet is part of [Pet Pixi Pro](#-pet-pixi-pro---photo-pet-wardrobe--ultra-hd), a one-time purchase.)*
+- **See them in soft 3D** - with **Ultra HD** every pet becomes a little glossy 3D toy, outfits included. *(Pro)*
+- **Cozy, never needy** - pets never die, run away or get sick. No account, no sign-in, no ads.
+- **Works everywhere you browse** - Google Chrome, Microsoft Edge, Brave and Opera.
 
 <p align="center">
-  <a href="https://chromewebstore.google.com/detail/fgafahmolfgajejjdmeoimapeojnfipf?utm_source=github&utm_medium=readme"><b>🧩 Add Pet Pixi to Chrome — free</b></a>
+  <a href="https://chromewebstore.google.com/detail/fgafahmolfgajejjdmeoimapeojnfipf?utm_source=github&utm_medium=readme"><b>🧩 Add Pet Pixi to Chrome - free</b></a>
 </p>
 
 ---
 
-## 🆕 What's new in 1.0.6
+## 🆕 What's new in 1.0.7
 
-- 🦵 **Pets really walk** — in HD and Ultra HD, legs, body, head and tail move on their own: a proper four-legged walk, a gallop when they run, a wagging tail and gentle breathing when they rest.
-- ↔️ **Front or side view** — cat, dog, fox, bunny, panda and raccoon can also walk in profile. Pick it per pet on its card.
+- 🔥 **Care streaks** - feed, pet or play with any pet once a day and watch your streak grow. The count sits next to **Toss** at the top of the popup with a flickering pixel flame that lights up once today is kept and changes colour as you go (orange → pink at 30 days → blue at 100 → violet → gold at a full year).
+- ⌛ **Don't break it** - the flame waits unlit until you've cared for a pet today, and an hourglass appears in the last 4 hours before midnight. Hit milestones (3, 7, 14, 30, 50, 100 days…) for a celebration on the page.
+- 🛟 **3 streak passes a month** - for everyone. Missed a day? A pass saves your streak automatically. When this month's passes are used up, the next missed day starts the streak again from 1. Passes refill on the 1st.
+- ⭐ **Streak restore with Pro** - out of passes? Pro members can still bring a broken streak back within 7 days. Your pets are fine either way - bond never goes down.
+
+### Earlier: 1.0.6
+
+- 🦵 **Pets really walk** - in HD and Ultra HD, legs, body, head and tail move on their own: a proper four-legged walk, a gallop when they run, a wagging tail and gentle breathing when they rest.
+- ↔️ **Front or side view** - cat, dog, fox, bunny, panda and raccoon can also walk in profile. Pick it per pet on its card.
 - 💀 **A new skeleton** with swinging arms, and smoother, cleaner edges on every pet.
-- 🧹 **A tidier popup** — neater pet card buttons and wardrobe pet picker.
+- 🧹 **A tidier popup** - neater pet card buttons and wardrobe pet picker.
 
 ### 🌳 Version history
 
 ```text
 Pet Pixi
-├── 1.0.6  ← latest
+├── 1.0.7  ← latest
+│   ├── 🔥 Care streak with an animated flame next to Toss (colour grows with the streak)
+│   ├── ⌛ Hourglass before midnight, milestone celebrations on the page
+│   ├── 🛟 3 streak passes a month: a missed day doesn't end your streak
+│   └── ⭐ Pro: restore a broken streak within 7 days
+├── 1.0.6
 │   ├── 🦵 Pets really walk: legs, head and tail move, gallop when running, tail wags at rest
 │   ├── ↔️ Front / side view for cat, dog, fox, bunny, panda and raccoon
 │   ├── 💀 New skeleton with swinging arms
@@ -117,7 +129,7 @@ Pet Pixi
       <sub>Chrome Web Store → Add to Chrome → adopt your first pet → pin it</sub>
     </td>
     <td width="50%" align="center">
-      <a href="assets/howto-pro.mp4"><img src="assets/howto-pro.jpg" alt="Video: how to get Pet Pixi Pro — checkout, license key and activation (1 minute)" width="100%"></a><br>
+      <a href="assets/howto-pro.mp4"><img src="assets/howto-pro.jpg" alt="Video: how to get Pet Pixi Pro - checkout, license key and activation (1 minute)" width="100%"></a><br>
       <b>How to get Pet Pixi Pro</b><br>
       <sub>Unlock Pro → pay by card → copy your key → paste &amp; activate</sub>
     </td>
@@ -128,13 +140,13 @@ Pet Pixi
 
 ## 🐾 Meet the pets
 
-27 hand-made pixel friends. Pick one (or up to **five** — ten with Pro) and they follow you from tab to tab.
+27 hand-made pixel friends. Pick one (or up to **five** - ten with Pro) and they follow you from tab to tab.
 
 <p align="center">
   <img src="assets/pets.svg" alt="All 27 Pet Pixi pets: bunny, cat, chicken, Clippo, cockatiel, crab, dog, dino, Finley, fox, frog, horse, Mod, monkey, Morph, panda, raccoon, rat, Rocky, rubber duck, skeleton, snail, snake, squirrel, Mossling, turtle and Zappy" width="100%">
 </p>
 
-Every pet has its own favourite food 🍖 — feed them that and they're extra happy.
+Every pet has its own favourite food 🍖 - feed them that and they're extra happy.
 
 | Pet | Loves | Pet | Loves | Pet | Loves |
 |---|---|---|---|---|---|
@@ -154,16 +166,16 @@ Every pet has its own favourite food 🍖 — feed them that and they're extra h
 
 ### 🏡 Lives in your tabs
 - Your pets walk, idle, blink, nap and explore along the **bottom of every website** you open.
-- **Synced across all your tabs** — same pets, same stats, and your pet is right where you left it when you switch tabs.
+- **Synced across all your tabs** - same pets, same stats, and your pet is right where you left it when you switch tabs.
 - **Hover** a pet for its little toolbar: 🍖 Feed · ⚽ Play · ❤️ Pet · 🌙 Nap · ✕ Hide.
 - **Click** to pet it, or **stroke** it by moving your mouse back and forth over it.
-- **Drag & drop** your pet anywhere — it tumbles back down with a bounce.
+- **Drag & drop** your pet anywhere - it tumbles back down with a bounce.
 
 ### ⚽ Play ball
-- **Play as much as you like** — hit ⚽ and your pet runs after the ball, every time.
-- **30 toy balls** — classic, beach, stripes, polka dots, stars, tennis, hoops, two-tone and patches, in lots of colours. Each throw picks a different one, so with several pets you can tell whose ball is whose.
-- **Big throws** — a pet on the left throws to the right (and back again), right across the screen.
-- 🎲 **Surprise toss** — tap **Toss** at the top of the Pet Pixi popup and a ball drops from the top of the page at a random spot. A random pet spots it and races to catch it. It's just for fun: no XP and no limits, so toss as often as you like.
+- **Play as much as you like** - hit ⚽ and your pet runs after the ball, every time.
+- **30 toy balls** - classic, beach, stripes, polka dots, stars, tennis, hoops, two-tone and patches, in lots of colours. Each throw picks a different one, so with several pets you can tell whose ball is whose.
+- **Big throws** - a pet on the left throws to the right (and back again), right across the screen.
+- 🎲 **Surprise toss** - tap **Toss** at the top of the Pet Pixi popup and a ball drops from the top of the page at a random spot. A random pet spots it and races to catch it. It's just for fun: no XP and no limits, so toss as often as you like.
 - Balls and snacks **wait for their pet**, and keep going when you switch to another tab in the same window.
 
 ### 🤝 Friends & meetups
@@ -175,9 +187,9 @@ When two pets bump into each other, they play out a little scene:
 
 | Scene | What happens |
 |---|---|
-| 💬 **Chat** | They take turns "talking" in speech bubbles — ♪ ? … ✦ ❤️ — hopping as they speak, then wave goodbye. |
+| 💬 **Chat** | They take turns "talking" in speech bubbles - ♪ ? … ✦ ❤️ - hopping as they speak, then wave goodbye. |
 | 🦘 **Leapfrog** | One crouches, the other jumps right over it to the far side ✦ |
-| 🏃 **Tag** | "!" — one runs off, the other chases, then a happy hop. |
+| 🏃 **Tag** | "!" - one runs off, the other chases, then a happy hop. |
 | 💃 **Dance** | Alternating hops, little spins and music notes. |
 | 😴 **Snuggle** *(night)* | They curl up side by side for a nap. |
 
@@ -191,7 +203,7 @@ Pets also wander over to visit each other on their own, and meetups make both of
 After **8 pm** pets slow down, glow softly and walk to the **bottom-right corner**, where they fall asleep side by side in little **nightcaps** while fireflies come out. In the morning they wake up with a stretch and a ☀️. (Settings: *Follow clock · Always · Never*.)
 
 ### 🧭 Free roam *(optional)*
-Turn it on and pets explore **every edge of the window** — up the walls and upside down along the top. Food and balls still land on the floor, so pets walk all the way round to reach them.
+Turn it on and pets explore **every edge of the window** - up the walls and upside down along the top. Food and balls still land on the floor, so pets walk all the way round to reach them.
 
 ### 👗 Wardrobe
 <p align="center">
@@ -200,8 +212,8 @@ Turn it on and pets explore **every edge of the window** — up the walls and up
 
 Dress your pets in the **Wardrobe** tab: pick a pet, then tap through **Hats · Face · Neck · Outfits · Back · Coats**. Every tile shows *your* pet wearing the item, and the big preview turns around and tries on any look. Feeling lucky? Hit **🎲 Surprise me**.
 
-- **Free bond rewards** — one new item at every bond level: 🎀 bow · 🔔 collar & bell · 🌸 flower · 🧣 bandana · 🥳 party hat · 😊 blush · 👑 crown · 🧶 scarf · ⭐ star.
-- **With Pro** — 81 colour coats, outfits (hoodie, striped sweater, raincoat, denim jacket, tuxedo, bumblebee, ghost), wings (angel, bat, butterfly, fairy), a hero cape and a balloon, bow ties, pearls, flower leis and gold chains, 17 hats from wizard to pirate, and shades, monocles and eye patches.
+- **Free bond rewards** - one new item at every bond level: 🎀 bow · 🔔 collar & bell · 🌸 flower · 🧣 bandana · 🥳 party hat · 😊 blush · 👑 crown · 🧶 scarf · ⭐ star.
+- **With Pro** - 81 colour coats, outfits (hoodie, striped sweater, raincoat, denim jacket, tuxedo, bumblebee, ghost), wings (angel, bat, butterfly, fairy), a hero cape and a balloon, bow ties, pearls, flower leis and gold chains, 17 hats from wizard to pirate, and shades, monocles and eye patches.
 - Everything fits all 27 pets, and your pets wear their look on every website.
 - In **Ultra HD** *(Pro)* every item gets the same smooth edges and 3D lighting as your pet.
 
@@ -216,7 +228,7 @@ Dress your pets in the **Wardrobe** tab: pick a pet, then tap through **Hats · 
 Three easy ways, each with **this tab / this site / all tabs**:
 1. **Right-click** any page (or the toolbar icon) → *Hide pets on this tab / site / all tabs*.
 2. The pet's **✕** button.
-3. The **popup** — one click to hide or show again.
+3. The **popup** - one click to hide or show again.
 
 Pets also hide automatically in **fullscreen** video.
 
@@ -224,21 +236,32 @@ Pets also hide automatically in **fullscreen** video.
 
 ## ❤️ Bond levels & daily care
 
-Bond shows how close you and a pet are. It grows from **caring a little every day** — not from clicking fast — and it **never goes down**. Pets never die, run away or get sick. 🫶
+Bond shows how close you and a pet are. It grows from **caring a little every day** - not from clicking fast - and it **never goes down**. Pets never die, run away or get sick. 🫶
 
 | Activity | XP | Daily limit |
 |---|---|---|
-| 🍖 Feed when hungry | +3 (+5 with favourite food) | 3 meals, 45 min apart — full pets politely refuse |
-| ⚽ Play ball | +4 | Play as much as you like — 3 games a day give XP, 3 min apart |
+| 🍖 Feed when hungry | +3 (+5 with favourite food) | 3 meals, 45 min apart - full pets politely refuse |
+| ⚽ Play ball | +4 | Play as much as you like - 3 games a day give XP, 3 min apart |
 | ❤️ Pet / stroke | +1 | 10 cuddles |
-| ✅ **Daily care goal** — 1 meal + 1 game + 5 cuddles | **+5 bonus** | once a day |
-| 📅 Daily visit | +5, plus +2 per day in a row (up to +10) | once a day |
+| ✅ **Daily care goal** - 1 meal + 1 game + 5 cuddles | **+5 bonus** | once a day |
+| 📅 Daily visit | +5, plus +2 per day of your 🔥 care streak (up to +10) | once a day |
 
 Each pet can earn up to **30 XP a day** from feeding, playing and cuddles. The popup shows today's progress on every pet.
 
+### 🔥 Care streak
+
+Feed, pet or play with **any** pet at least once a day to keep your streak going - the count sits next to **Toss** at the top of the popup.
+
+- The pixel flame is **lit** once today is kept and waits unlit until then. In the last 4 hours before midnight a ⌛ appears.
+- The flame changes colour as the streak grows: **orange** → **pink** (30 days) → **blue** (100) → **violet** (200) → **gold** (365).
+- Milestones at 3, 7, 14, 30, 50, 100, 150, 200, 365, 500 and 1000 days get a celebration on the page.
+- 🛟 **3 passes a month:** a missed day uses a pass and your streak lives on (the missed day just doesn't count). The popup shows how many are left; they refill on the 1st of every month.
+- No passes left? The next missed day starts the streak again from 1. **Pro** can still restore a broken streak within 7 days.
+- No guilt: pets never notice a broken streak, and bond never goes down.
+
 | Lv | Title | XP | Unlocks |
 |---|---|---|---|
-| 1 | New friend | 0 | — |
+| 1 | New friend | 0 | - |
 | 2 | Buddy | 15 | 🎀 Bow |
 | 3 | Pal | 45 | 🔔 Collar & bell |
 | 4 | Close friend | 90 | 🌸 Flower |
@@ -249,11 +272,11 @@ Each pet can earn up to **30 XP a day** from feeding, playing and cuddles. The p
 | 9 | Inseparable | 600 | 🧶 Scarf |
 | 10 | **Legendary bond** | 800 | ⭐ Star |
 
-Bond rewards are always free. Unlocked items appear in the **Wardrobe** tab — locked ones can still be tried on in the preview.
+Bond rewards are always free. Unlocked items appear in the **Wardrobe** tab - locked ones can still be tried on in the preview.
 
 ---
 
-## ⭐ Pet Pixi Pro — Photo Pet, Wardrobe & Ultra HD
+## ⭐ Pet Pixi Pro - Photo Pet, Wardrobe & Ultra HD
 
 <p align="center">
   <b>Your pet, your style.</b> Bring your <i>real</i> pet into your browser, dress up every pet you love, and see them all in soft 3D.
@@ -316,20 +339,22 @@ Pet Pixi is free and complete on its own. Pro adds your own pet, a lot more styl
 | | Free | Pro ★ |
 |---|:---:|:---:|
 | 27 hand-drawn pixel pets | ✅ | ✅ |
-| Feed, pet, drag & drop — and unlimited ball play with 30 toy balls | ✅ | ✅ |
+| Feed, pet, drag & drop - and unlimited ball play with 30 toy balls | ✅ | ✅ |
 | Bond levels 1–10 + 9 free bond rewards | ✅ | ✅ |
 | Friends & meetups, day & night, free roam | ✅ | ✅ |
 | Pets at once | 5 | **10** |
-| 📷 **Photo Pet** — your own pet in your tabs | — | ✅ |
-| 🎨 **81 colour coats** | — | ✅ |
-| 👕 **Outfits, wings, capes, 17 hats, shades** | — | ✅ |
-| 🎀 **Place, resize & tilt accessories on your photo** | — | ✅ |
-| ✨ **Ultra HD** — soft 3D pets (and outfits) with real light & gloss | — | ✅ |
+| 📷 **Photo Pet** - your own pet in your tabs | - | ✅ |
+| 🎨 **81 colour coats** | - | ✅ |
+| 👕 **Outfits, wings, capes, 17 hats, shades** | - | ✅ |
+| 🎀 **Place, resize & tilt accessories on your photo** | - | ✅ |
+| ✨ **Ultra HD** - soft 3D pets (and outfits) with real light & gloss | - | ✅ |
+| 🔥 Care streak + 3 missed-day passes a month | ✅ | ✅ |
+| 🔥 **Restore a broken streak** (within 7 days) | - | ✅ |
 
 <details>
 <summary><b>📸 Tips for the best Photo Pet</b></summary>
 
-- **Best result:** a **PNG with a transparent background** (cut your pet out first with your phone's "lift subject" / "remove background" tool). Ordinary photos work too — plain backgrounds are removed automatically.
+- **Best result:** a **PNG with a transparent background** (cut your pet out first with your phone's "lift subject" / "remove background" tool). Ordinary photos work too - plain backgrounds are removed automatically.
 - 🔒 **Your photo never leaves your computer.** Everything is processed inside the extension; only the small finished pet is kept.
 - 🐕 **Kinds of pet:** dog, cat, bunny, bird, flying, duck, hamster, turtle or snake/fish. You can change it later from the pet card.
 </details>
@@ -340,12 +365,12 @@ Payments are handled by [Dodo Payments](https://dodopayments.com), who take care
 
 1. [Install Pet Pixi](https://chromewebstore.google.com/detail/fgafahmolfgajejjdmeoimapeojnfipf?utm_source=github&utm_medium=readme) (free), open the popup → **Pro ★** → **Unlock Pro** (the current price is shown there). Or tap any ★ Pro item in the Wardrobe, or **Ultra HD ★** in Settings.
 2. Pay on the secure Dodo Payments checkout. Your **license key** arrives by email.
-3. Paste the key into the popup (**Pro ★** → *Already bought Pro? Enter your key*) → **Activate**. Done — no sign-up, no password.
+3. Paste the key into the popup (**Pro ★** → *Already bought Pro? Enter your key*) → **Activate**. Done - no sign-up, no password.
 4. Turn on 3D pets: **Settings → Pixel style → Ultra HD ★**.
 
 ▶ **[Watch how it works (1 min)](assets/howto-pro.mp4)**
 
-Pet Pixi is made by one indie developer — every Pro unlock helps keep it ad-free and growing with new pets and outfits. Thank you! 💖
+Pet Pixi is made by one indie developer - every Pro unlock helps keep it ad-free and growing with new pets and outfits. Thank you! 💖
 
 <sub>Pet Pixi checks your key with Dodo Payments once a day. If you're offline, Pro keeps working (for up to 30 days without a check). Every pet you adopted stays yours, Pro or not.</sub>
 
@@ -356,7 +381,7 @@ Pet Pixi is made by one indie developer — every Pro unlock helps keep it ad-fr
 Pet Pixi is private by design.
 
 - **No accounts, no ads, no tracking of what you browse.** Pet Pixi never reads page content, web addresses or anything you type.
-- Your pets and settings live **only on your computer** — uninstalling removes them.
+- Your pets and settings live **only on your computer** - uninstalling removes them.
 - Photo Pet photos are processed **on your computer** and never uploaded.
 - **Optional anonymous usage stats** (switch off any time in *Settings*): once a day a random install id, version, browser language, pet types and whether Pro is on. Your **IP address is never stored**.
 
@@ -386,7 +411,7 @@ Full privacy policy: **[PRIVACY.md](PRIVACY.md)**
 </p>
 
 1. Open **[Pet Pixi on the Chrome Web Store](https://chromewebstore.google.com/detail/fgafahmolfgajejjdmeoimapeojnfipf?utm_source=github&utm_medium=readme)** and click **Add to Chrome**.
-2. The welcome page opens — pick your first pet and give it a name.
+2. The welcome page opens - pick your first pet and give it a name.
 3. Open any website and look down. Your new friend is already exploring. 🎉
 
 Tip: pin Pet Pixi from the 🧩 puzzle-piece menu so your pets are one click away.
@@ -408,7 +433,7 @@ Works in Chrome and other Chromium browsers (Edge, Brave, Opera).
 - [ ] Call your pet to the cursor with a shortcut
 - [ ] More poses for Photo Pets
 
-Ideas welcome — open an issue! 💡
+Ideas welcome - open an issue! 💡
 
 ---
 
@@ -423,7 +448,7 @@ Install <a href="https://chromewebstore.google.com/detail/fgafahmolfgajejjdmeoim
 <details>
 <summary><b>Can I turn a photo of my own pet into a pixel pet?</b></summary>
 
-Yes — that's Photo Pet, part of Pet Pixi Pro (one-time purchase). Upload a photo of your dog, cat, bunny, bird or any pet, keep it as a cut-out sticker or turn it into pixel art, and it lives in your browser tabs like the other pets. The photo is processed on your computer and never uploaded.
+Yes - that's Photo Pet, part of Pet Pixi Pro (one-time purchase). Upload a photo of your dog, cat, bunny, bird or any pet, keep it as a cut-out sticker or turn it into pixel art, and it lives in your browser tabs like the other pets. The photo is processed on your computer and never uploaded.
 </details>
 
 <details>
@@ -441,25 +466,31 @@ Never. Hungry or lonely pets just look a bit sad and show a small bubble. Bond l
 <details>
 <summary><b>Will my pets sync to my other computer?</b></summary>
 
-No — on purpose. Pets live only in this Chrome profile, with no account. Another Chrome (or profile) starts fresh, so you can adopt different friends there.
+No - on purpose. Pets live only in this Chrome profile, with no account. Another Chrome (or profile) starts fresh, so you can adopt different friends there.
 </details>
 
 <details>
 <summary><b>Why didn't I get XP when I clicked Feed again?</b></summary>
 
-Bond grows from daily care, not fast clicking: full pets refuse food, meals give XP up to 3 times a day, and 3 games of ball a day give XP (3 min apart). You can still play ball as much as you like — extra games just don't add XP. The popup and a note above your pet tell you exactly why and when. Want to play without thinking about XP? The **Toss** ball at the top of the popup is always just for fun.
+Bond grows from daily care, not fast clicking: full pets refuse food, meals give XP up to 3 times a day, and 3 games of ball a day give XP (3 min apart). You can still play ball as much as you like - extra games just don't add XP. The popup and a note above your pet tell you exactly why and when. Want to play without thinking about XP? The **Toss** ball at the top of the popup is always just for fun.
+</details>
+
+<details>
+<summary><b>How does the streak work? What if I miss a day?</b></summary>
+
+Feed, pet or play with any pet once a day and the 🔥 count next to **Toss** goes up by one. If a whole day goes by without any care, one of your 3 monthly streak passes saves it automatically. When the passes for this month are used up, a missed day starts the streak again from 1 (passes refill on the 1st). With Pet Pixi Pro you can restore it from the popup (click the flame) within 7 days of the missed day. Your pets don't mind either way - they never get sick or sad because of a streak, and bond never goes down.
 </details>
 
 <details>
 <summary><b>What is Ultra HD?</b></summary>
 
-A Pet Pixi Pro pixel style (Settings → Pixel style → **Ultra HD ★**). Every pet is drawn at four times the detail and lit like a little 3D toy — rounded body, light from above, glossy highlights, soft shadows and shiny eyes — and hats, glasses, wings and outfits match. You can switch back to HD or Retro any time. Without Pro you can preview it in Settings.
+A Pet Pixi Pro pixel style (Settings → Pixel style → **Ultra HD ★**). Every pet is drawn at four times the detail and lit like a little 3D toy - rounded body, light from above, glossy highlights, soft shadows and shiny eyes - and hats, glasses, wings and outfits match. You can switch back to HD or Retro any time. Without Pro you can preview it in Settings.
 </details>
 
 <details>
 <summary><b>Is Pro a subscription? Can I get a refund?</b></summary>
 
-Pro is a **one-time** purchase — no subscription. Payments, receipts and refunds are handled by Dodo Payments — reply to your receipt email or visit <a href="https://github.com/ThevinMalaka/pet-pixi-chrome-extension">github.com/ThevinMalaka/pet-pixi-chrome-extension</a>.
+Pro is a **one-time** purchase - no subscription. Payments, receipts and refunds are handled by Dodo Payments - reply to your receipt email or visit <a href="https://github.com/ThevinMalaka/pet-pixi-chrome-extension">github.com/ThevinMalaka/pet-pixi-chrome-extension</a>.
 </details>
 
 <details>
