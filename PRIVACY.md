@@ -1,8 +1,8 @@
 # Pet Pixi - Privacy Policy
 
-_Last updated: 16 November 2026_
+_Last updated: 15 December 2026_
 
-Pet Pixi is a Chrome extension that shows pixel pets at the bottom of your web pages. It has **no accounts and no ads**, and it **does not read or collect your browsing**.
+Pet Pixi is a Chrome extension that shows pixel pets at the bottom of your web pages. It has **no accounts and no ads**, and it **does not read or collect your browsing**. (The optional Pet Run leaderboard below is just a nickname you choose - no email, no password.)
 
 ## What is stored on your computer
 Everything Pet Pixi needs to work is saved only in your browser's local extension storage (`chrome.storage.local`) on this computer:
@@ -11,6 +11,7 @@ Everything Pet Pixi needs to work is saved only in your browser's local extensio
 - Photo Pets you created - either a small pixel-art version or a small cut-out of your photo (resized to about 160 px), depending on the look you chose. Your original photo is not kept.
 - your Pet Pixi Pro license key, if you bought one
 - a random install id used for the anonymous statistics below
+- your Pet Run game progress (levels, stars, missions, shop items), and - only if you join the leaderboard - your nickname, its country code and a random secret that lets this Chrome update your scores
 
 "Hide pets on this tab" is remembered only until the tab is closed or Chrome restarts.
 
@@ -25,9 +26,24 @@ To understand how many people use Pet Pixi and which pets they like, the extensi
 
 The server works out the **country** your request came from (by looking up the connection address in a country table, then discarding the address) and records it with the day. **It does not store your IP address.** When you uninstall, Chrome opens a goodbye page that tells the server this install id was removed.
 
+The server's answer to this message can include the current price of Pet Pixi Pro (for example during a sale) and how often the popup may show a short note about Pro, so the popup shows the right price. Nothing else comes back, and nothing about you is used to choose them: everyone gets the same answer. Your choices about those notes ("Don't show again") stay on your computer.
+
 You can switch this off at any time: **Pet Pixi popup → Settings → Share anonymous usage stats**, or on the welcome page before your first pet. When it is off, nothing is sent and no uninstall page is opened.
 
 Statistics are only seen by the developer, kept for as long as they are useful to improve Pet Pixi, and never sold or shared for advertising. Because they are anonymous, we usually cannot tell which record belongs to you; turning the setting off stops all collection.
+
+## Pet Run leaderboard (optional, off until you join)
+You can play Pet Run without joining. If you choose to join the leaderboard, you pick a **nickname** (3-16 letters, numbers or _). Then:
+- The server stores your **nickname**, the **country** your connection comes from (looked up in a country table, then the address is discarded - **your IP address is not stored**), your **Pet Run scores** (coins earned in Pet Run this week, and your best stars and finished levels) and the dates they changed.
+- The server gives this Chrome a random secret, kept only on your computer, so only you can update your scores or name. The server keeps only a one-way fingerprint (hash) of it.
+- **Everyone who opens the leaderboard can see your nickname, country flag and scores.** Please don't use your real name.
+- Nothing else is sent: no email, no password, no install id, no pet names, no browsing data. Your scores are sent after each run while you are on the leaderboard, and the boards are fetched when you open them.
+- **Not joined?** After a run, and on the Game tab of the Pet Pixi popup, you see the leaderboard and where your score *would* place. For that it sends only the score number (this week's Pet Run coins, or your stars); nothing is stored and no name is involved. While anonymous statistics are switched off, this doesn't happen automatically - the 🏆 button still shows the board when you ask.
+- **Sharing your place** (📤) makes a picture on your computer and opens the site you pick (X, Facebook, WhatsApp, Reddit) with a ready-made text. Nothing is posted unless you post it there.
+- Names that are rude or pretend to be official are refused, and the developer can hide a name from the boards.
+- **Leaving deletes it:** Pet Run → 🏆 → Leave removes your nickname and every score from the server at once. Uninstalling the extension deletes the secret, so the scores can no longer be changed; ask us (see Contact) if you want them removed after that.
+
+This uses the same server as the statistics above, but it is separate from them: it doesn't depend on the statistics setting, and leaderboard records are not linked to the statistics install id.
 
 ## Photos
 When you create a Photo Pet, your photo is processed entirely inside the extension on your computer. **It is never uploaded anywhere.** Only the small finished pet (pixel art or a small cut-out) is kept, on your computer.

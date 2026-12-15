@@ -2,12 +2,12 @@
   <a href="https://chromewebstore.google.com/detail/fgafahmolfgajejjdmeoimapeojnfipf?utm_source=github&utm_medium=readme"><img src="assets/banner.svg" alt="Pet Pixi Chrome extension - tiny pixel pets that live in your browser tabs, even your own pet" width="100%"></a>
 </p>
 
-<h1 align="center">Pet Pixi - Pixel Pets for Your Chrome Tabs</h1>
+<h1 align="center">Pet Pixi - Virtual Pet Game & Pixel Pets for Your Chrome Tabs</h1>
 
 <p align="center">
   <b>Tiny pixel pets that live in your tabs - even your own pet.</b><br>
   Adopt one of 27 cute pixel pets, or turn a photo of your real dog, cat or bunny into a pixel pet that walks along the bottom of every website.<br>
-  Feed it, pet it, play ball, watch it nap in a nightcap - and grow your bond a little every day.
+  Feed it, pet it, play ball, watch it nap in a nightcap - and race it through 10 worlds in the <b>Pet Run</b> game.
 </p>
 
 <p align="center">
@@ -27,7 +27,8 @@
 <p align="center">
   <a href="https://chromewebstore.google.com/detail/fgafahmolfgajejjdmeoimapeojnfipf?utm_source=github&utm_medium=readme"><b>🧩 Add to Chrome</b></a> ·
   <a href="https://github.com/ThevinMalaka/pet-pixi-chrome-extension"><b>🌐 GitHub</b></a> ·
-  <a href="#-whats-new-in-107">What's new</a> ·
+  <a href="#-whats-new-in-200">What's new</a> ·
+  <a href="#-pet-run---the-pet-pixi-game"><b>🎮 Pet Run</b></a> ·
   <a href="#-how-to-videos">Videos</a> ·
   <a href="#-install">Install</a> ·
   <a href="#-features">Features</a> ·
@@ -46,6 +47,7 @@ Pet Pixi is a free **virtual pet Chrome extension**. It puts a tiny **pixel pet*
 
 - **Pick a pixel pet** - 27 hand-drawn friends: cat, dog, bunny, fox, panda, frog, dino, turtle, snail and more.
 - **Or bring your own pet** - upload a photo of your real dog, cat, bunny or bird and Pet Pixi turns it into a **pixel art pet** (or a cute cut-out sticker) that lives in your tabs. Your photo is processed on your computer and never uploaded. *(Photo Pet is part of [Pet Pixi Pro](#-pet-pixi-pro---photo-pet-wardrobe--ultra-hd), a one-time purchase.)*
+- **Play Pet Run** - a free mini game: your pet runs, jumps and flips through 10 worlds, collects coins and races players around the world on an optional leaderboard.
 - **See them in soft 3D** - with **Ultra HD** every pet becomes a little glossy 3D toy, outfits included. *(Pro)*
 - **Cozy, never needy** - pets never die, run away or get sick. No account, no sign-in, no ads.
 - **Works everywhere you browse** - Google Chrome, Microsoft Edge, Brave and Opera.
@@ -56,25 +58,47 @@ Pet Pixi is a free **virtual pet Chrome extension**. It puts a tiny **pixel pet*
 
 ---
 
-## 🆕 What's new in 1.0.7
+## 🆕 What's new in 2.0.0
 
-- 🔥 **Care streaks** - feed, pet or play with any pet once a day and watch your streak grow. The count sits next to **Toss** at the top of the popup with a flickering pixel flame that lights up once today is kept and changes colour as you go (orange → pink at 30 days → blue at 100 → violet → gold at a full year).
-- ⌛ **Don't break it** - the flame waits unlit until you've cared for a pet today, and an hourglass appears in the last 4 hours before midnight. Hit milestones (3, 7, 14, 30, 50, 100 days…) for a celebration on the page.
-- 🛟 **3 streak passes a month** - for everyone. Missed a day? A pass saves your streak automatically. When this month's passes are used up, the next missed day starts the streak again from 1. Passes refill on the 1st.
-- ⭐ **Streak restore with Pro** - out of passes? Pro members can still bring a broken streak back within 7 days. Your pets are fine either way - bond never goes down.
+The biggest update yet: **Pet Pixi has a game.** 🎮
 
-### Earlier: 1.0.6
+- 🏃 **Pet Run** - your own pet runs through **10 worlds** (meadow, forest, autumn, beach, desert, dry desert, snow, ice, volcano and a starry night). Jump over rocks, ponds, thorns and rolling boulders, flip in the air for bonus coins, and reach the 🏁 for up to ★★★. Milestones 🚩 bring you back after a bump, so every level is fair. Car-style controls: → faster, ← slower, ↓ brake, Space jump.
+- 🪙 **Coins instead of XP** - caring for your pets and playing Pet Run fills one coin vault. Your old XP became coins (nothing lost), and bond levels still grow and never go down.
+- 🎯 **Daily missions and a 7-day gift** - 3 small goals every day and a gift calendar that waits for you if you miss a day.
+- 🛒 **Coin shop** - stronger 🧲 magnet, 🛡️ shield and ×2 power-ups, an extra heart, and sparkle, heart, star and rainbow trails.
+- 🏆 **World leaderboard (optional)** - join with just a nickname (no email, no password), see your country flag next to your place, and race for **this week's** top spot or the **all-time** stars. After a run you see where you are - or where you'd be - and you can leave any time.
+- 📤 **Share your place** - a picture card of your pet, your place and your flag, ready for X, Facebook, WhatsApp, Reddit or anywhere.
+- ⏸ **Pause** - Esc, P or the ⏸ button, and the game pauses by itself when you switch tabs.
+- 🎮 **Game tab** in the popup - coins, today's missions, your worlds, your leaderboard place and one tap to play.
 
-- 🦵 **Pets really walk** - in HD and Ultra HD, legs, body, head and tail move on their own: a proper four-legged walk, a gallop when they run, a wagging tail and gentle breathing when they rest.
-- ↔️ **Front or side view** - cat, dog, fox, bunny, panda and raccoon can also walk in profile. Pick it per pet on its card.
-- 💀 **A new skeleton** with swinging arms, and smoother, cleaner edges on every pet.
-- 🧹 **A tidier popup** - neater pet card buttons and wardrobe pet picker.
+### Earlier: 1.0.10
+
+- 🔎 **Easier to find** - a clearer Chrome Web Store name for people looking for a cute virtual pet. Same pets, same features.
+
+### Earlier: 1.0.9
+
+- 🏷️ **Sale banner** - when Pet Pixi Pro is on sale, the top of the Pets tab says so: the sale price, the regular price crossed out, how long it lasts and a **See Pro** button. ✕ hides it for that sale.
+- 🙈 **Pro notes you can switch off** - free users may see a short Pet Pixi Pro note when they open the popup, at most once a day. **Don't show again** turns it (and sale banners) off for good, or use **Settings → Pro offers**. Pro members never see either.
 
 ### 🌳 Version history
 
 ```text
 Pet Pixi
-├── 1.0.7  ← latest
+├── 2.0.0  ← latest
+│   ├── 🏃 Pet Run: a runner game with your own pet - 10 worlds, flips, power-ups, ★★★
+│   ├── 🪙 Coins replace XP (old XP became coins, bond never drops)
+│   ├── 🎯 Daily missions, 7-day gift, 🛒 coin shop with trails
+│   ├── 🏆 Optional world leaderboard with country flags (nickname only)
+│   ├── 📤 Share your place as a picture card
+│   └── ⏸ Pause + a 🎮 Game tab in the popup
+├── 1.0.10
+│   └── 🔎 New store name: Cute Virtual Pet & Pixel Pets for Every Tab
+├── 1.0.9
+│   ├── 🏷️ Sale banner on the Pets tab with a See Pro button
+│   └── 🙈 Short Pro note now and then - Don't show again turns it off for good
+├── 1.0.8
+│   └── 🏷️ Pro sales: the Unlock Pro button shows a sale price, regular price crossed out
+├── 1.0.7
 │   ├── 🔥 Care streak with an animated flame next to Toss (colour grows with the streak)
 │   ├── ⌛ Hourglass before midnight, milestone celebrations on the page
 │   ├── 🛟 3 streak passes a month: a missed day doesn't end your streak
@@ -171,11 +195,22 @@ Every pet has its own favourite food 🍖 - feed them that and they're extra hap
 - **Click** to pet it, or **stroke** it by moving your mouse back and forth over it.
 - **Drag & drop** your pet anywhere - it tumbles back down with a bounce.
 
+### 🎮 Pet Run - the Pet Pixi game
+A free side-scrolling runner starring **your own pet** (any of them - pick who runs). Open it from the **🎮 Game** tab or the 🪙 coin chip in the popup.
+- **10 worlds**, each harder and longer: meadow, forest, autumn, beach, desert, dry desert (quicksand!), snow, ice (slippery!), volcano and a starry night. More are on the way.
+- **Drive it like a car:** → one gear faster, ← slower (or reverse), ↓ brake, Space / ↑ jump (hold for higher), **F** full screen, **Esc / P** pause.
+- **Flip** - jump again in the air for a flip, double or triple; land it for bonus coins and a growing combo.
+- **Power-ups** on the path: 🧲 magnet, 🛡️ shield and ×2 coins. Pet food gives coins and hearts - your pet's favourite gives more.
+- **Milestones** 🚩 - a bump sends you back to the last flag, not to the start. Finish for ★, collect 70 % of the coins for ★★, no bumps for ★★★.
+- **Daily missions**, a **7-day gift** and a **coin shop** (power-up upgrades, an extra heart, trails).
+- 🏆 **Leaderboard (optional):** join with a nickname to see your country flag on **this week's** coin board and the **all-time** star board. Not joined? After a run you still see where you'd be. **📤 Share** turns your place into a picture card.
+- Coins go into the same vault as your care coins (capped per day, so playing is fun, not a grind).
+
 ### ⚽ Play ball
 - **Play as much as you like** - hit ⚽ and your pet runs after the ball, every time.
 - **30 toy balls** - classic, beach, stripes, polka dots, stars, tennis, hoops, two-tone and patches, in lots of colours. Each throw picks a different one, so with several pets you can tell whose ball is whose.
 - **Big throws** - a pet on the left throws to the right (and back again), right across the screen.
-- 🎲 **Surprise toss** - tap **Toss** at the top of the Pet Pixi popup and a ball drops from the top of the page at a random spot. A random pet spots it and races to catch it. It's just for fun: no XP and no limits, so toss as often as you like.
+- 🎲 **Surprise toss** - tap **Toss** at the top of the Pet Pixi popup and a ball drops from the top of the page at a random spot. A random pet spots it and races to catch it. It's just for fun: no coins and no limits, so toss as often as you like.
 - Balls and snacks **wait for their pet**, and keep going when you switch to another tab in the same window.
 
 ### 🤝 Friends & meetups
@@ -238,15 +273,15 @@ Pets also hide automatically in **fullscreen** video.
 
 Bond shows how close you and a pet are. It grows from **caring a little every day** - not from clicking fast - and it **never goes down**. Pets never die, run away or get sick. 🫶
 
-| Activity | XP | Daily limit |
+| Activity | 🪙 Coins | Daily limit |
 |---|---|---|
 | 🍖 Feed when hungry | +3 (+5 with favourite food) | 3 meals, 45 min apart - full pets politely refuse |
-| ⚽ Play ball | +4 | Play as much as you like - 3 games a day give XP, 3 min apart |
+| ⚽ Play ball | +4 | Play as much as you like - 3 games a day give coins, 3 min apart |
 | ❤️ Pet / stroke | +1 | 10 cuddles |
 | ✅ **Daily care goal** - 1 meal + 1 game + 5 cuddles | **+5 bonus** | once a day |
 | 📅 Daily visit | +5, plus +2 per day of your 🔥 care streak (up to +10) | once a day |
 
-Each pet can earn up to **30 XP a day** from feeding, playing and cuddles. The popup shows today's progress on every pet.
+Each pet can earn up to **30 coins a day** from feeding, playing and cuddles. Coins go into your coin vault (spend them in the Pet Run shop) and also count as that pet's **bond** - spending coins never lowers a bond. The popup shows today's progress on every pet.
 
 ### 🔥 Care streak
 
@@ -259,7 +294,7 @@ Feed, pet or play with **any** pet at least once a day to keep your streak going
 - No passes left? The next missed day starts the streak again from 1. **Pro** can still restore a broken streak within 7 days.
 - No guilt: pets never notice a broken streak, and bond never goes down.
 
-| Lv | Title | XP | Unlocks |
+| Lv | Title | Coins earned with this pet | Unlocks |
 |---|---|---|---|
 | 1 | New friend | 0 | - |
 | 2 | Buddy | 15 | 🎀 Bow |
@@ -342,6 +377,8 @@ Pet Pixi is free and complete on its own. Pro adds your own pet, a lot more styl
 | Feed, pet, drag & drop - and unlimited ball play with 30 toy balls | ✅ | ✅ |
 | Bond levels 1–10 + 9 free bond rewards | ✅ | ✅ |
 | Friends & meetups, day & night, free roam | ✅ | ✅ |
+| 🎮 **Pet Run** game - 10 worlds, missions, daily gift, coin shop | ✅ | ✅ |
+| 🏆 World leaderboard with country flags + 📤 share (optional) | ✅ | ✅ |
 | Pets at once | 5 | **10** |
 | 📷 **Photo Pet** - your own pet in your tabs | - | ✅ |
 | 🎨 **81 colour coats** | - | ✅ |
@@ -384,6 +421,7 @@ Pet Pixi is private by design.
 - Your pets and settings live **only on your computer** - uninstalling removes them.
 - Photo Pet photos are processed **on your computer** and never uploaded.
 - **Optional anonymous usage stats** (switch off any time in *Settings*): once a day a random install id, version, browser language, pet types and whether Pro is on. Your **IP address is never stored**.
+- **Optional Pet Run leaderboard:** only if you join, with a **nickname** - no email, no password. Your nickname, country flag and Pet Run scores are public on the board; **Leave** deletes them. Not joined? After a run (and on the popup's Game tab) the board shows where your score would place (only the number is sent, nothing is kept) - and not even that while stats are switched off.
 
 Full privacy policy: **[PRIVACY.md](PRIVACY.md)**
 
@@ -426,6 +464,9 @@ Works in Chrome and other Chromium browsers (Edge, Brave, Opera).
 - [x] Ultra HD: soft 3D pets
 - [x] Unlimited ball play with 30 toy balls
 - [x] Real walking animations and side views
+- [x] Pet Run game with 10 worlds, missions and a coin shop
+- [x] World leaderboard with country flags
+- [ ] More Pet Run worlds (levels 11-20)
 - [ ] Seasonal events (snowy days, spooky nights)
 - [ ] A little pet diary
 - [ ] Export / import your pets
@@ -470,9 +511,21 @@ No - on purpose. Pets live only in this Chrome profile, with no account. Another
 </details>
 
 <details>
-<summary><b>Why didn't I get XP when I clicked Feed again?</b></summary>
+<summary><b>Is there a game in Pet Pixi?</b></summary>
 
-Bond grows from daily care, not fast clicking: full pets refuse food, meals give XP up to 3 times a day, and 3 games of ball a day give XP (3 min apart). You can still play ball as much as you like - extra games just don't add XP. The popup and a note above your pet tell you exactly why and when. Want to play without thinking about XP? The **Toss** ball at the top of the popup is always just for fun.
+Yes - **Pet Run**, free for everyone. Open the Pet Pixi popup → **🎮 Game** → ▶. Your own pet runs, jumps and flips through 10 worlds, collecting coins. Pause any time with **Esc**.
+</details>
+
+<details>
+<summary><b>Do I need an account for the leaderboard?</b></summary>
+
+No. The leaderboard is optional and needs only a nickname - no email, no password, no sign-in. Pet Pixi keeps a random key on your computer so only you can update your scores. Your country flag comes from your connection (the IP address is never stored). **🏆 → Leave** deletes your name and scores from the board.
+</details>
+
+<details>
+<summary><b>Why didn't I get coins when I clicked Feed again?</b></summary>
+
+Bond grows from daily care, not fast clicking: full pets refuse food, meals give coins up to 3 times a day, and 3 games of ball a day give coins (3 min apart). You can still play ball as much as you like - extra games just don't add coins. The popup and a note above your pet tell you exactly why and when. Want to play without thinking about coins? The **Toss** ball at the top of the popup is always just for fun - and **Pet Run** is where coins really pile up.
 </details>
 
 <details>
