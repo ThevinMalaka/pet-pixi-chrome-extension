@@ -7,7 +7,7 @@
 <p align="center">
   <b>Tiny pixel pets that live in your tabs - even your own pet.</b><br>
   Adopt one of 27 cute pixel pets, or turn a photo of your real dog, cat or bunny into a pixel pet that walks along the bottom of every website.<br>
-  Feed it, pet it, play ball, watch it nap in a nightcap - and race it through 10 worlds in the <b>Pet Run</b> game.
+  Feed it, pet it, play ball, watch it nap in a nightcap - and race your friends live in the <b>Pet Run</b> game.
 </p>
 
 <p align="center">
@@ -27,7 +27,7 @@
 <p align="center">
   <a href="https://chromewebstore.google.com/detail/fgafahmolfgajejjdmeoimapeojnfipf?utm_source=github&utm_medium=readme"><b>🧩 Add to Chrome</b></a> ·
   <a href="https://github.com/ThevinMalaka/pet-pixi-chrome-extension"><b>🌐 GitHub</b></a> ·
-  <a href="#-whats-new-in-200">What's new</a> ·
+  <a href="#-whats-new-in-300">What's new</a> ·
   <a href="#-pet-run---the-pet-pixi-game"><b>🎮 Pet Run</b></a> ·
   <a href="#-how-to-videos">Videos</a> ·
   <a href="#-install">Install</a> ·
@@ -47,7 +47,7 @@ Pet Pixi is a free **virtual pet Chrome extension**. It puts a tiny **pixel pet*
 
 - **Pick a pixel pet** - 27 hand-drawn friends: cat, dog, bunny, fox, panda, frog, dino, turtle, snail and more.
 - **Or bring your own pet** - upload a photo of your real dog, cat, bunny or bird and Pet Pixi turns it into a **pixel art pet** (or a cute cut-out sticker) that lives in your tabs. Your photo is processed on your computer and never uploaded. *(Photo Pet is part of [Pet Pixi Pro](#-pet-pixi-pro---photo-pet-wardrobe--ultra-hd), a one-time purchase.)*
-- **Play Pet Run** - a free mini game: your pet runs, jumps and flips through 10 worlds, collects coins and races players around the world on an optional leaderboard.
+- **Play Pet Run** - a free mini game: your pet runs, jumps and flips through endless levels in 10 worlds, collects coins, races your friends **live** and climbs an optional world leaderboard.
 - **See them in soft 3D** - with **Ultra HD** every pet becomes a little glossy 3D toy, outfits included. *(Pro)*
 - **Cozy, never needy** - pets never die, run away or get sick. No account, no sign-in, no ads.
 - **Works everywhere you browse** - Google Chrome, Microsoft Edge, Brave and Opera.
@@ -58,7 +58,32 @@ Pet Pixi is a free **virtual pet Chrome extension**. It puts a tiny **pixel pet*
 
 ---
 
-## 🆕 What's new in 2.0.0
+## 🆕 What's new in 3.0.0
+
+**Race your friends, live.** 🏁
+
+- 🏁 **Live races** - 2 to 8 players run the same level at the same time, and you see everyone's pet running next to yours. Make a room, share its 5-letter code, press start. The first pet to the flag wins.
+- 🔒 **Locked or open rooms** - a locked room needs the code; unlock it and anyone can join from the list.
+- 🗺 **The host picks the track** - any of the 10 worlds, by day, at sunset, at night or at dawn. Every track is open in a race, even ones you haven't unlocked yet.
+- 📍 **See who is where** - one line under the game shows every pet on the way to the flag, with names and places.
+- 🪙 **Prizes** - 60, 30 and 15 coins for the first three, plus every coin you pick up, straight into your wallet.
+- 📤 **Share the result** - a picture with every player's place, pet, flag and time.
+- 🏠 **A simpler Pet Run home** - pick your pet, pick a level, press **Play** or **Race friends**. Every button says what it does, and today's missions are written out below the game.
+- ⚡ **Smoother running** - Pet Run draws a new picture for every refresh of your screen (120 a second on a 120 Hz screen), without hitches when a run starts, and adjusts itself on slower computers.
+
+Racing is optional and needs only a nickname - no email, no password.
+
+### Earlier: 2.1.0
+
+- ♾️ **Endless levels in Pet Run** - finished level 10? Keep going! From level 11 the levels never run out. Each one is a little harder until it reaches a tough-but-fair top, and the 10 worlds come back with a new sky every 10 levels: 🌅 sunset, 🌙 night and 🌄 dawn. Levels 1-10 stay exactly as they were, so your stars are safe.
+- 📖 **Level pages** - the level picker shows 20 levels at a time with ‹ › arrows, and the popup's Game tab shows the levels around your next one.
+- 🏆 **Leaderboard ready for it** - all-time stars and levels now grow with every level you finish.
+
+### Earlier: 2.0.1
+
+- ⭐ **A cleaner Pro page** - the Pro tab is now short and easy to read: four tiles (Photo Pet, Wardrobe, Ultra HD, 10 pets), one clear **Unlock Pro** button and the license key box below it. Sale prices sit neatly on their own line.
+
+### Earlier: 2.0.0
 
 The biggest update yet: **Pet Pixi has a game.** 🎮
 
@@ -78,13 +103,24 @@ The biggest update yet: **Pet Pixi has a game.** 🎮
 ### Earlier: 1.0.9
 
 - 🏷️ **Sale banner** - when Pet Pixi Pro is on sale, the top of the Pets tab says so: the sale price, the regular price crossed out, how long it lasts and a **See Pro** button. ✕ hides it for that sale.
-- 🙈 **Pro notes you can switch off** - free users may see a short Pet Pixi Pro note when they open the popup, at most once a day. **Don't show again** turns it (and sale banners) off for good, or use **Settings → Pro offers**. Pro members never see either.
+- 🙈 **Pro notes you can switch off** - free users may see a short Pet Pixi Pro note when they open the popup or Pet Run, at most once a day in all. **Don't show again** turns it (and sale banners) off for good, or use **Settings → Pro offers**. Pro members never see either.
 
 ### 🌳 Version history
 
 ```text
 Pet Pixi
-├── 2.0.0  ← latest
+├── 3.0.0  ← latest
+│   ├── 🏁 Live races with friends: 2-8 players, locked or open rooms, coin prizes
+│   ├── 📍 A track line that shows where every pet is
+│   ├── 📤 Share the race result with all players
+│   ├── 🏠 A simpler Pet Run home screen
+│   └── ⚡ Smoother Pet Run on every screen
+├── 2.1.0
+│   ├── ♾️ Pet Run: endless levels - level 11 and up never run out
+│   └── 🌅 The 10 worlds come back at sunset, night and dawn
+├── 2.0.1
+│   └── ⭐ A shorter, clearer Pro page with one big Unlock Pro button
+├── 2.0.0
 │   ├── 🏃 Pet Run: a runner game with your own pet - 10 worlds, flips, power-ups, ★★★
 │   ├── 🪙 Coins replace XP (old XP became coins, bond never drops)
 │   ├── 🎯 Daily missions, 7-day gift, 🛒 coin shop with trails
@@ -197,13 +233,15 @@ Every pet has its own favourite food 🍖 - feed them that and they're extra hap
 
 ### 🎮 Pet Run - the Pet Pixi game
 A free side-scrolling runner starring **your own pet** (any of them - pick who runs). Open it from the **🎮 Game** tab or the 🪙 coin chip in the popup.
-- **10 worlds**, each harder and longer: meadow, forest, autumn, beach, desert, dry desert (quicksand!), snow, ice (slippery!), volcano and a starry night. More are on the way.
+- **10 worlds**, each harder and longer: meadow, forest, autumn, beach, desert, dry desert (quicksand!), snow, ice (slippery!), volcano and a starry night.
+- **Endless levels** - after level 10 the levels never run out: the worlds come back harder, at 🌅 sunset, 🌙 night and 🌄 dawn. Everyone gets the same level 47, so the leaderboard is fair.
 - **Drive it like a car:** → one gear faster, ← slower (or reverse), ↓ brake, Space / ↑ jump (hold for higher), **F** full screen, **Esc / P** pause.
 - **Flip** - jump again in the air for a flip, double or triple; land it for bonus coins and a growing combo.
 - **Power-ups** on the path: 🧲 magnet, 🛡️ shield and ×2 coins. Pet food gives coins and hearts - your pet's favourite gives more.
 - **Milestones** 🚩 - a bump sends you back to the last flag, not to the start. Finish for ★, collect 70 % of the coins for ★★, no bumps for ★★★.
 - **Daily missions**, a **7-day gift** and a **coin shop** (power-up upgrades, an extra heart, trails).
 - 🏆 **Leaderboard (optional):** join with a nickname to see your country flag on **this week's** coin board and the **all-time** star board. Not joined? After a run you still see where you'd be. **📤 Share** turns your place into a picture card.
+- 🏁 **Live races (optional):** press **Race friends**, make a room and share the 5-letter code - or join an open room from the list. The host picks the track: 10 worlds, each at four times of day, all open. 2-8 players run it at the same time with their pets side by side. There are no hearts and no shop upgrades in a race, so it's fair: a bump only costs you the way back to the last flag. The first three win 60, 30 and 15 coins.
 - Coins go into the same vault as your care coins (capped per day, so playing is fun, not a grind).
 
 ### ⚽ Play ball
@@ -377,7 +415,8 @@ Pet Pixi is free and complete on its own. Pro adds your own pet, a lot more styl
 | Feed, pet, drag & drop - and unlimited ball play with 30 toy balls | ✅ | ✅ |
 | Bond levels 1–10 + 9 free bond rewards | ✅ | ✅ |
 | Friends & meetups, day & night, free roam | ✅ | ✅ |
-| 🎮 **Pet Run** game - 10 worlds, missions, daily gift, coin shop | ✅ | ✅ |
+| 🎮 **Pet Run** game - endless levels, missions, daily gift, coin shop | ✅ | ✅ |
+| 🏁 Live races with friends, 2-8 players (optional) | ✅ | ✅ |
 | 🏆 World leaderboard with country flags + 📤 share (optional) | ✅ | ✅ |
 | Pets at once | 5 | **10** |
 | 📷 **Photo Pet** - your own pet in your tabs | - | ✅ |
@@ -422,6 +461,7 @@ Pet Pixi is private by design.
 - Photo Pet photos are processed **on your computer** and never uploaded.
 - **Optional anonymous usage stats** (switch off any time in *Settings*): once a day a random install id, version, browser language, pet types and whether Pro is on. Your **IP address is never stored**.
 - **Optional Pet Run leaderboard:** only if you join, with a **nickname** - no email, no password. Your nickname, country flag and Pet Run scores are public on the board; **Leave** deletes them. Not joined? After a run (and on the popup's Game tab) the board shows where your score would place (only the number is sent, nothing is kept) - and not even that while stats are switched off.
+- **Optional live races:** use the same nickname. While you race, the other players in the room see your nickname, country flag, wins, pet and position. Pet names and photos are never sent, and there is no chat. Finished races (places and times) are kept for 90 days; **Leave** deletes yours.
 
 Full privacy policy: **[PRIVACY.md](PRIVACY.md)**
 
@@ -466,7 +506,9 @@ Works in Chrome and other Chromium browsers (Edge, Brave, Opera).
 - [x] Real walking animations and side views
 - [x] Pet Run game with 10 worlds, missions and a coin shop
 - [x] World leaderboard with country flags
-- [ ] More Pet Run worlds (levels 11-20)
+- [x] Endless Pet Run levels
+- [x] Live races with friends
+- [ ] New Pet Run worlds with new tricks (bounce mushrooms, moon jumps)
 - [ ] Seasonal events (snowy days, spooky nights)
 - [ ] A little pet diary
 - [ ] Export / import your pets
@@ -513,7 +555,13 @@ No - on purpose. Pets live only in this Chrome profile, with no account. Another
 <details>
 <summary><b>Is there a game in Pet Pixi?</b></summary>
 
-Yes - **Pet Run**, free for everyone. Open the Pet Pixi popup → **🎮 Game** → ▶. Your own pet runs, jumps and flips through 10 worlds, collecting coins. Pause any time with **Esc**.
+Yes - **Pet Run**, free for everyone. Open the Pet Pixi popup → **🎮 Game** → ▶. Your own pet runs, jumps and flips through endless levels, collecting coins. Pause any time with **Esc**.
+</details>
+
+<details>
+<summary><b>How do I race my friends?</b></summary>
+
+Open **Pet Run → 🏁 Race friends**, pick a nickname and press **Make a room**. Send the 5-letter code to your friends; they open **Race friends** in their own Pet Pixi and type it in. When everyone is there, the host presses **Start the race**. Want to race anyone? Open the lock and your room can be joined from the list.
 </details>
 
 <details>

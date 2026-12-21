@@ -1,6 +1,6 @@
 # Pet Pixi - Privacy Policy
 
-_Last updated: 15 December 2026_
+_Last updated: 21 December 2026_
 
 Pet Pixi is a Chrome extension that shows pixel pets at the bottom of your web pages. It has **no accounts and no ads**, and it **does not read or collect your browsing**. (The optional Pet Run leaderboard below is just a nickname you choose - no email, no password.)
 
@@ -44,6 +44,13 @@ You can play Pet Run without joining. If you choose to join the leaderboard, you
 - **Leaving deletes it:** Pet Run → 🏆 → Leave removes your nickname and every score from the server at once. Uninstalling the extension deletes the secret, so the scores can no longer be changed; ask us (see Contact) if you want them removed after that.
 
 This uses the same server as the statistics above, but it is separate from them: it doesn't depend on the statistics setting, and leaderboard records are not linked to the statistics install id.
+
+## Live races (optional)
+Racing other players in Pet Run uses the same nickname. While the race screen or a race is open, the game keeps a connection to the server above and sends:
+- the secret that proves the nickname is yours, and the room you make or join
+- what your running pet looks like (its type, colours, outfit and hat) and, during a race, its position on the track
+
+The other players in the room see your nickname, country flag, number of wins, pet and position. Rooms, including locked ones, are listed with the host's nickname, flag and level; the code of a locked room is never shown. There is no chat. **Your pets' names are not sent, and Photo Pets are never sent:** the others see an ordinary pet of the same kind. Rooms and positions are kept only in the server's memory while the room exists. Stored are how many races your nickname has won and, for 90 days, a short record of each finished race (level, time, open or locked, and each player's place and time), so we can see that races work. **Leave** deletes your wins and your results. After a race, any player can make a picture of the results (places, nicknames, flags, pets and times) to share; it is drawn on their own computer and goes only where they send it. The connection closes when you close the race screen.
 
 ## Photos
 When you create a Photo Pet, your photo is processed entirely inside the extension on your computer. **It is never uploaded anywhere.** Only the small finished pet (pixel art or a small cut-out) is kept, on your computer.
